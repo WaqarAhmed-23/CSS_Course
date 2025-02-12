@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* ******** Types of selectors ******** */
+
+        /* There are Six types of selector:
+        1st--> Element selector- It's use for elements like:
+        body,div,h1,paragraph,span,ul,nav,main,select etc...
+        for ex: body{}
+
+        2nd--> ID selector- It's use for particular ID
+        for ex: #Id_Name{}
+
+        3rd--> Class selector- It's use for one or more classes
+        for ex: .Class_Name{} 
+
+        4th--> Universal selector- (*) Can be used as universal selector
+        to select all the elements :) 
+        for ex: *{Apply_Rules} 
+
+        5th--> Nested Selector - It is use to select nested elements(Child elements)
+        for ex: .Parent_ElementClass h1{} 
+
+        6th--> Attributes selector - It is use to select a attributes
+        for ex: [Attribute]{} */
+
+        body {
+            background-color: gray;
+        }
+
+        /* Here we can group selectors like that:
+           h1, #blue, .green {} */
+        h1,
+        h3 {
+            background-color: black;
+            color: white;
+            border: 4px solid rgb(60, 14, 14);
+        }
+
+        /* ******* Element Selector ******** */
+        div {
+            background-color: antiquewhite;
+        }
+
+        /* ******** Class & ID Selector With Element Selector ******** */
+        #aquamarine,
+        .black,
+        h4 {
+            background-color: aquamarine;
+            color: black;
+        }
+
+        /* ******** Universal Selector ******** */
+        /* This will change the default margin & padding then convert into 0  */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ******** Nested Selector ******** */
+        p strong {
+            color: white;
+            border: 2px solid black;
+            background-color: black;
+        }
+
+        /* ******** Attribute Selector ******** */
+        [disabled] {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="box-1">
+            <h1 align="center"><b><u>CSS Selector page</u></b></h1>
+            <hr>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quidem repellat esse possimus inventore. Ullam
+                culpa nemo ipsa quos! Natus facere odit mollitia aspernatur reiciendis, inventore maiores dicta quod
+                facilis
+                aliquid.</p>
+            <div id="aquamarine">Thsi is another div with Id</div>
+            <div class="black">Thsi is another div with Class</div>
+            <h1>This is another H1</h1>
+            <h4>This is h4</h4>
+        </div>
+        <div class="box-2">
+            <section>
+                <p>
+                    <strong>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium, neque ad, omnis aut
+                        aliquid
+                        blanditiis nobis exercitationem labore quas amet est, dolorem doloremque.
+                    </strong>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iusto, ad beatae. Aliquam et ex iure
+                    molestiae,
+                    recusandae ipsam eligendi odio eos quis eius veniam officiis impedit atque? Quas, voluptatem
+                    architecto
+                    ullam aliquid ea in iste sit natus, eveniet perspiciatis repellat maiores laboriosam! Placeat,
+                    cumque odit!
+                </p>
+            </section>
+            <section>
+                <div class="btn">
+                    <button disabled>Click me</button>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>

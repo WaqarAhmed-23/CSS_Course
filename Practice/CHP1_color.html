@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 1</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .red{
+            background: red;
+            color: whitesmoke;
+        }
+
+        #head{
+            background:rgba(0, 0, 0, 1);
+            color: #ffff;
+            border: 2px solid white;
+        }
+
+        /* multiple classes */
+        .p-1{
+            background:rgb(80, 80, 80)
+        }
+        .p-2{
+            color:whitesmoke;
+        }
+        /* CSS always gives first priority to last occurrence in multiple classes or properties */
+        .p-3{
+            border: 3px solid indianred;
+            border: 3px solid rgba(0, 0, 0, 1) ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="red">
+        This div has red bg
+    </div>
+    <div id="head">
+        This div has Id Head
+    </div>
+    <p class="p-1 p-2 p-3">This paragraph has multiple classes with different properties</p>
+    <span class="red">Lorem ipsum dolor sit amet consectetur.</span>
+    </body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Positioning</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .mainContain {
+            background-color: black;
+            height: 31.25rem;
+            width: 31.25rem;
+            border: 10px solid black;
+            margin: 1.6rem auto;
+            box-sizing: border-box;
+        }
+
+        .box-1 {
+            height: 25rem;
+            width: 25rem;
+            border: 10px solid white;
+            border-radius: 50%;
+            position: relative;
+            top: 2rem;
+            left: 2.5rem;
+            color: white;
+            text-shadow: 0rem 0rem .85rem black;
+            box-shadow: 0px 0px 50px inset rgb(0, 78, 245);
+            text-align: center;
+        }
+
+        .box-1 p {
+            position: relative;
+            top: 6rem;
+            padding: 6rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="box-1">
+            <!-- <p>Black Hole</p> -->
+            <p>Relative Position Circle With Relative Para</p>
+        </div>
+    </div>
+</body>
+
+</html>

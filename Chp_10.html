@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text alignment & borders with radius</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .mainContain {
+            background-color: #515151;
+            display: flex;
+        }
+
+        .textContainer {
+            background-color: black;
+            color: white;
+            border: 2px solid white;
+            padding: 20px;
+            margin: 16px;
+            width: 400px;
+            height: 400px;
+        }
+
+        .textContainer h1 {
+            border: 1px solid white;
+            text-align: center;
+            margin: 8px;
+            padding: 3px;
+        }
+
+        .textContainer h2 {
+            border: 1px solid white;
+            text-align: right;
+            margin: 8px;
+            padding: 3px;
+        }
+
+        .textContainer h3 {
+            border: 1px solid white;
+            text-align: left;
+            margin: 8px;
+            padding: 3px;
+        }
+
+        .textContainer h4 {
+            border: 1px solid white;
+            margin: 12px;
+            text-align: justify;
+        }
+
+        .borderContainer-1,
+        .borderContainer-2 {
+            background-color: black;
+            color: white;
+            border: 2px solid white;
+            height: 400px;
+            width: 400px;
+            padding: 20px;
+            margin: 16px;
+        }
+
+        .border-1,
+        .border-2,
+        .border-3,
+        .border-4,
+        .border-5,
+        .border-6 {
+            border-width: 1px;
+            border-color: white;
+            margin: 12px;
+            padding: 3px;
+            text-align: center;
+        }
+
+        .border-1 {
+            border-style: solid;
+        }
+
+        .border-2 {
+            border-style: dashed;
+        }
+
+        .border-3 {
+            border-style: dotted;
+        }
+
+        .border-4 {
+            border-style: double;
+        }
+
+        .border-5 {
+            border-style: groove;
+        }
+
+        .border-6 {
+            border-style: hidden;
+        }
+
+        .borderContainer-2 h1,
+        h2,
+        h3 {
+            border: 1px solid white;
+            margin: 12px;
+            padding: 3px;
+            text-align: center;
+        }
+
+        .borderContainer-2 h1 {
+            border-radius: 12px;
+        }
+
+        .borderContainer-2 h2 {
+            border-radius: 50%;
+            height: 150px;
+            width: 150px;
+            padding: 50px;
+        }
+
+        .borderContainer-2 h3 {
+            border-radius: 3cm
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="mainContain">
+
+        <div class="textContainer">
+            <h1>Text alignment center</h1>
+            <h2>Text alignment right side</h2>
+            <h3>Text alignment left side</h3>
+            <h4>Text alignment justify</h4>
+        </div>
+        <div class="borderContainer-1">
+            <div class="border-1">
+                Solid border
+            </div>
+            <div class="border-2">
+                Dashed border
+            </div>
+            <div class="border-3">
+                Dotted border
+            </div>
+            <div class="border-4">
+                Double border
+            </div>
+            <div class="border-5">
+                Groove border
+            </div>
+            <div class="border-6">
+                Hidden border
+            </div>
+        </div>
+        <div class="borderContainer-2">
+            <h1>Border radius in px</h1>
+            <h2>Border radius in percentage</h2>
+            <h3>Border radius in cm</h3>
+        </div>
+    </div>
+
+    </div>
+</body>
+
+</html>

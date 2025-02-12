@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS selectors</title>
+    <style>
+        /* ******** Types of advanced CSS selectors ********    
+            1st--> Descendant selector (space):
+            2nd--> Child selector (>):
+            3rd--> Adjacent sibling selector (+):
+            4th--> General sibling selector (~);
+        */
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        header,
+        footer {
+            background-color: white;
+            height: 4rem;
+            text-align: center;
+            font-size: 3rem;
+            padding: 0.50rem;
+        }
+
+        .mainContain {
+            height: 100%;
+            width: 100%;
+            background-color: black;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 2rem;
+            display: flex;
+        }
+
+        .box-1,
+        .box-2,
+        .box-3,
+        .box-4,
+        .box-5 {
+            height: 250px;
+            width: 250px;
+            box-sizing: border-box;
+            display: inline-block;
+            background-color: #dadada;
+            margin: 0.75rem;
+            text-align: center;
+        }
+
+        /* 1st--> Descendant selector (space): */
+        .box-1 p {
+            display: inline block;
+            background-color: green;
+            color: yellow;
+        }
+
+        /* 2nd--> Child selector (>): */
+        .box-2>p {
+            background-color: beige;
+        }
+
+        .box-3 ul li a {
+            text-decoration: none;
+            text-align: center;
+            color: black;
+        }
+
+        .box-3 ul li p {
+            margin: 0;
+        }
+
+        /* 3rd--> Adjacent sibling selector (+): */
+        /* Note: Here the previous element should be li then only the selector will select the element;*/
+        .box-3 ul li+p {
+            color: red;
+        }
+
+        /* 4th--> General sibling selector (~): */
+        .box-4~.box-5 {
+            background-color: seagreen;
+        }
+    </style>
+</head>
+
+<body>
+    <header>This is Header</header>
+    <div class="mainContain">
+        <div class="box-1">
+            <p>box-1: Descendant selector</p>
+            <div class="childSelector">
+                <p>Descendant nested child</p>
+            </div>
+        </div>
+        <div class="box-2">
+            <p>box-2: Child selector</p>
+            <div class="childSelector">
+                <p>Child selector nested child</p>
+            </div>
+        </div>
+        <div class="box-3">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <p> Adjacent sibling</p>
+                <li><a href="#">About Us</a></li>
+                <p> Another Adjacent sibling</p>
+                <p>logo paragraph</p>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="box-4">
+            box 4 general Sibling
+        </div>
+        <div class="box-5">
+            box 4 general Sibling
+        </div>
+    </div>
+
+    <footer>This is Footer</footer>
+</body>
+
+</html>

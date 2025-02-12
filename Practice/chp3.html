@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box-Model</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* Here margin collapse has done */
+        header{
+            height: 60px;
+            background:black;
+            color: white;
+            border: 2px solid white;
+            margin: 10px;
+        }
+        /* Here also margin collapse ahs done  */
+        .content{
+            background: red;
+            color:rgb(0, 0, 0);
+            height: 90vh;
+            padding: 40px;
+            margin: 20px;
+            /* Here we have use box-sizing property */
+            box-sizing: border-box;
+        }
+        h1{
+            text-align: center;
+            height: 40px;
+            background: black;
+            color: white;
+            padding: 8px;
+            margin-bottom: 6px;
+            border: 4px solid gray;
+        }
+        footer{
+            background-color: black;
+            color:white;
+            height: 20px;
+            border: 3px solid white;
+            padding: 6px;
+            margin: 10px;
+        }
+        .center{
+            text-align: center;
+        }
+    </style>
+</head>
+<!-- ******* Layout of a simple website ******** -->
+<body>
+    <!-- Header part -->
+    <header>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </header>
+
+    <!-- Web content  -->
+    <div class="content">
+        <h1 class="cont-head">This is our main content</h1>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo ducimus culpa qui. Veritatis amet laborum modi
+        mollitia quae provident ipsam hic maxime deserunt!
+    </div>
+
+    <!-- Footer part -->
+    <footer>
+       <p class="center"> Copyright &copy; Power_beast.34</p>
+    </footer>
+</body>
+
+</html>

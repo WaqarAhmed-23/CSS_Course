@@ -1,0 +1,17 @@
+body {
+    background-color: gray;
+}
+
+#first {
+    background-color: aquamarine;
+}
+
+.black {
+    background-color: black;
+    color: white;
+}
+
+.aquamarine {
+    background-color: yellow;
+    border: 4px solid red;
+}

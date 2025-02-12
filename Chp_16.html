@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opacity & rgba colors</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .mainContain {
+            height: 600px;
+            background-image: url("https://wallpaperaccess.com/full/1244107.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding: 70px;
+        }
+
+        #box-1 {
+            height: 400px;
+            width: 400px;
+            display: block;
+            background-color: rgba(0, 0, 0, 1);
+            color: white;
+            text-align: center;
+            opacity: 0.5;
+            margin: 0px auto;
+            padding: 25px;
+
+        }
+
+        #box-1 p {
+            font-size: large;
+            padding: 20px;
+        }
+
+        #box-1:hover {
+            opacity: 0.89;
+        }
+
+        #box-1 h1:hover {
+            cursor: pointer;
+            color: rgb(255, 0, 0, 1);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div id="box-1">
+            <h1>Hello there</h1>
+            <hr>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, est. Itaque, laboriosam officia
+                repellendus quasi eos illum quis magnam nisi accusantium quos. Provident ad harum maiores earum eos,
+                voluptatum iste numquam facere et atque fugiat minus alias quisquam eligendi cupiditate, at impedit
+                dolorem vitae ducimus voluptatibus qui, laboriosam sit ab sequi? Animi nobis voluptatibus nesciunt earum
+                accusantium veritatis fugiat voluptas sint et ut repellat adipisci at porro incidunt architecto dolorum,
+                explicabo, eum quibusdam rerum dicta ullam labore. Pariatur, aut vitae quis fugiat impedit assumenda
+                illo voluptas temporibus in voluptatibus eveniet harum adipisci suscipit laudantium quaerat sunt odit
+                ipsa, necessitatibus nisi?</p>
+        </div>
+    </div>
+</body>
+
+</html>

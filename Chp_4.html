@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin/Padding And Types Of Borders </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ******** Margin & Padding in CSS ******** */
+        .content {
+            height: 423px;
+            width: 345px;
+            background: rgb(17, 107, 243);
+            /* They both are same margin & padding we can remember using example of clock */
+            /* margin: 12px; */
+            /* Syntax for margin:
+            margin: Top Right Bottom Left */
+            /* margin: 12px 12px 12px 12px; */
+            /* Syntax for vertical & horizontal margin or padding:
+            margin or padding: Top_&_Bottom Right_&_Left; */
+            margin: 12px 12px;
+            padding: 12px;
+        }
+
+        /* ******** Setting borders in CSS ******** */
+        .content {
+            border-width: 4px;
+            border-color: black;
+            /* Types of border-style in CSS:
+            border-style: none;
+            border-style: solid;
+            border-style: dashed;
+            border-style: dotted;
+            border-style: groove;
+            border-style: double;
+            border-style: dashed solid;
+            #Here 3 values are use for:
+            1st--> Top, 2nd--> Right & Left, 3rd--> Bottom; 
+            border-style: dashed double none; */
+            border-style: dashed groove none dotted;
+            /* Instead of this we can set as follows: 
+            border: 4px solid black; */
+        }
+
+        /* ******** Border radius property ******** */
+        .content {
+            border-radius: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi voluptatibus velit asperiores cum odit id unde,
+        minima culpa molestias labore et eius reprehenderit, dolorum illo? Dolorem numquam inventore ad provident, sequi
+        dolore ex. Iusto?
+    </div>
+</body>
+
+</html>

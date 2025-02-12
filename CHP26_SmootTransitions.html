@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .Heading {
+            height: 3rem;
+            background-color: rgba(0, 0, 0, 1);
+            color: white;
+            border: 2px solid black;
+            text-align: center;
+            transition: 1.5s;
+            padding: 0.50rem;
+        }
+
+        .Heading h1 {
+            font-size: 3rem;
+            transition: 2s;
+        }
+
+        .Heading:hover {
+            border-bottom: 3px solid rgb(52, 52, 52);
+            height: 20rem;
+        }
+
+        h1:hover {
+            margin: 8rem;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="Heading" id="parent">
+            <h1> Hover on Heading so see the transition </h1>
+        </div>
+    </div>
+</body>
+
+</html>

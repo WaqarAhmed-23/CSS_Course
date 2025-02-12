@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin Collapse And Box Sizing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box-1 {
+            background: rgb(88, 88, 88);
+            color: whitesmoke;
+            margin: 30px;
+            height: 76px;
+        }
+
+        /*  Margin collapse definition: When two margins from differet elements overlap,
+            the equilent margin is the grater of the two is called Margin Collapse.. 
+            #Here margin collapse occurs the margin between them is collapsed to the gratest margin */
+        .box-2 {
+            background: black;
+            color: whitesmoke;
+            margin: 20px;
+            height: 70px;
+            padding: 4px;
+            border: 2px solid whitesmoke;
+        }
+
+        /* ******** Box-Sizing property ******** */
+        /*  Definition of box sizing property:
+            It determines what out of padding and border is inluded in elements width and height can be content-box or border-box */
+        .box-sizing {
+            background-color: rgba(17, 107, 243, 1);
+            margin: 30px;
+            height: 16rem;
+            width: 233px;
+            border: 2px solid black;
+        }
+
+        .box-content {
+            background: rgb(54, 54, 54);
+            color: white;
+            height: 44px;
+            width: 100%;
+            padding: 6px;
+            border: 5px solid black;
+            /* box-sizing: content-box; #This will define it's include only content in width & height */
+            box-sizing: border-box;
+            /* This will define the content width and height inludes content + padding + border */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box-1">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem consequatur, tempora accusantium
+        repellat tenetur modi temporibus hic laboriosam delectus possimus excepturi asperiores rem error voluptatem
+        optio natus est soluta pariatur quam, esse quia placeat.
+    </div>
+    <div class="box-2">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est, explicabo, voluptatibus sed maxime neque
+        asperiores repellat atque eaque nemo deleniti iure corporis impedit tempore rerum veritatis excepturi porro cum,
+        sequi quidem eos mollitia. Ad itaque laboriosam soluta sed debitis necessitatibus.
+    </div>
+    <hr><br>
+    <div class="box-sizing">
+        This is parent container
+        <div class="box-content">
+            This is child container
+        </div>
+    </div>
+</body>
+
+</html>

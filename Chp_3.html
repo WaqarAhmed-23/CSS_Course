@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors in CSS</title>
+    <style>
+        /* ******** Types of Colors in CSS ******** */
+
+        /* ******** Types of color values in CSS ******** */
+        /*  1st--> RGB (Red, Green, Blue) or RGBA (Red, Green, Blue, Alpha)
+            Here Alpha means opacity 0 = "light"; 1 = "dark";
+            for ex: rgb(val-1, val-2, val-3); or rgba(0, 0, 0, 1); 
+
+            2nd--> HEX (Hexa decimal code for ex: #203b63)
+
+            3rd--> HSL (Hue saturation lightness) or HSLA (Hue saturation lightness, Alpha)
+            for ex: (8, 90%, 63%); or (8, 90%, 63%, 0.78);
+        */
+
+        * {
+            /* shortcut: m0+p0 */
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #ffffff;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .color-1 {
+            background-color: rgb(0, 0, 0, 1);
+            color: #ffffff;
+            height: 100px;
+            border: 2px solid rgba(0, 0, 0, 1);
+            font-family: inherit;
+        }
+
+        .color-2 {
+            font-family: inherit;
+            background-color: rgb(255, 228, 196);
+            color: rgb(36, 18, 5);
+            border: 2px solid rgb(23, 48, 123);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="color-1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur veniam voluptate culpa facere, dolore sequi
+        illo facilis magnam totam libero, id, non deleniti.
+    </div><br>
+    <div class="color-2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde dicta nesciunt blanditiis officia magni, deleniti
+        et temporibus voluptatem fuga recusandae quos quisquam iusto!
+    </div>
+</body>
+
+</html>

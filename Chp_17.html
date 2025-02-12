@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floating Elements</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgba(0, 0, 0, 1);
+        }
+
+        .mainContain {
+            background-color: #f5f5f5;
+            height: 800px;
+            padding-top: 70px;
+        }
+
+        .box-1,
+        .box-2,
+        .box-3 {
+            background-color: white;
+            height: 400px;
+            width: 400px;
+            border: 0px solid black;
+            display: inline-block;
+            margin: 6px;
+            border-radius: 12px;
+            box-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+            text-align: center;
+        }
+
+        .box-1 p,
+        .box-2 p,
+        .box-3 p {
+            padding: 25px;
+        }
+
+        .box-1 p img,
+        .box-2 p img,
+        .box-3 p img {
+            height: 100px;
+            width: 100px;
+            margin: 20px;
+        }
+
+        .box-1 p img {
+            float: left;
+        }
+
+        .box-2 p img,
+        .box-3 p img {
+            float: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="box-1">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam ad recusandae cumque officia a. Quis dicta
+                quod maxime ut iure nulla quia animi a, reiciendis repellendus quibusdam sit voluptatum vel cumque!
+                Harum perspiciatis possimus quisquam deserunt amet ratione? Consequuntur ipsa repellat molestiae qui
+                libero sequi beatae, ullam, sed dignissimos quae maxime eius quisquam numquam distinctio perspiciatis
+                consequatur ab reprehenderit tempora hic quia enim, voluptatem cumque. Omnis nisi voluptates nesciunt
+                alias eveniet repellendus corporis minima sunt debitis nihil, modi molestiae dolores.
+                <img src="https://wallpaperaccess.com/full/7175111.jpg" alt="floatImg">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, iusto aliquam a distinctio iure facilis
+                veniam soluta laudantium ducimus nostrum aliquid ab assumenda numquam eaque?.
+            </p>
+        </div>
+        <div class="box-2">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam ad recusandae cumque officia a. Quis dicta
+                quod maxime ut iure nulla quia animi a, reiciendis repellendus quibusdam sit voluptatum vel cumque!
+                Harum perspiciatis possimus quisquam deserunt amet ratione? Consequuntur ipsa repellat molestiae qui
+                libero sequi beatae, ullam, sed dignissimos quae maxime eius quisquam numquam distinctio perspiciatis
+                consequatur ab reprehenderit tempora hic quia enim, voluptatem cumque. Omnis nisi voluptates nesciunt
+                alias eveniet repellendus corporis minima sunt debitis nihil, modi molestiae dolores.
+                <img src="https://wallpaperaccess.com/full/7175111.jpg" alt="floatImg">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, iusto aliquam a distinctio iure facilis
+                veniam soluta laudantium ducimus nostrum aliquid ab assumenda numquam eaque?.
+            </p>
+        </div>
+        <div class="box-3">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam ad recusandae cumque officia a. Quis dicta
+                quod maxime ut iure nulla quia animi a, reiciendis repellendus quibusdam sit voluptatum vel cumque!
+                Harum perspiciatis possimus quisquam deserunt amet ratione? Consequuntur ipsa repellat molestiae qui
+                libero sequi beatae, ullam, sed dignissimos quae maxime eius quisquam numquam distinctio perspiciatis
+                consequatur ab reprehenderit tempora hic quia enim, voluptatem cumque. Omnis nisi voluptates nesciunt
+                alias eveniet repellendus corporis minima sunt debitis nihil, modi molestiae dolores.
+                <img src="https://wallpaperaccess.com/full/7175111.jpg" alt="floatImg">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, iusto aliquam a distinctio iure facilis
+                veniam soluta laudantium ducimus nostrum aliquid ab assumenda numquam eaque?.
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Selectors and Elements</title>
+    <style>
+        html {
+            width: 100%;
+            height: 100%;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .mainHeader {
+            height: 6rem;
+            background-color: rgba(0, 0, 0, 1);
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            box-sizing: border-box;
+            padding: 2rem;
+        }
+
+        .navbar ul li,
+        .navbar ul li a {
+            color: white;
+            display: inline-block;
+            box-sizing: border-box;
+            text-decoration: none;
+            margin: 0rem 1.8rem;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* ******** Pseudo Selectors ******** */
+        .navbar ul li a:hover {
+            color: gray;
+        }
+
+        .logo::before {
+            content: 'Logo';
+            border: 2px solid white;
+            padding: 1rem;
+            border-radius: 50%;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .searchBox::after {
+            content: "After"
+        }
+
+        .searchBox:hover {
+            color: red;
+        }
+
+        .mainContain {
+            text-align: center;
+            overflow: auto;
+            padding: 2rem;
+        }
+
+        .mainContain::first-letter {
+            color: red;
+            font-weight: bold;
+            font-size: 5rem;
+        }
+
+        .anotherElement {
+            display: inline-block;
+        }
+
+        .anotherElement::first-line {
+            color: blue;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .anotherElement img {
+            float: right;
+            margin: 2rem;
+        }
+
+        .textSelection {
+            display: block;
+        }
+
+        .textSelection h1 {
+            height: 3rem;
+            text-align: center;
+            display: block;
+        }
+
+        /* ******** Pseudo Elements ******** */
+        ::selection {
+            background-color: rgba(0, 0, 0, 1);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="mainHeader">
+        <nav class="navbar">
+            <ul id="navList">
+                <li><a href="#"><span class="logo"></span></a></li>
+                <li><a href="javascript:void(0);">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#"><span class="searchBox"></span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="mainContain">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ex, esse nam incidunt unde quia explicabo
+            ratione, animi perferendis accusamus voluptatibus ullam mollitia eos dignissimos ut! Accusamus blanditiis
+            quisquam consequuntur voluptas nulla vero dolorem quas error fugiat, laudantium, repellat ipsum recusandae
+            explicabo aliquid voluptates corporis delectus architecto consectetur assumenda placeat quos. Quo accusamus
+            incidunt fugiat, tenetur aspernatur veniam harum quae impedit beatae exercitationem consectetur unde
+            reprehenderit officiis. Eveniet nobis sint dicta? Dolor voluptatum officiis maiores delectus, eaque unde
+            sunt. Et amet ad, delectus nihil similique in maxime fuga laborum natus ipsam, alias aperiam fugiat at
+            dolorum debitis repellat ducimus ratione possimus perferendis aliquam nostrum pariatur voluptatum quam!
+            Minima eaque numquam quia quod maxime aperiam voluptatibus quas quo porro atque aliquam vitae, eos, modi
+            vero error laborum velit culpa nam. Sunt rem hic aliquid, mollitia, quia ex temporibus iste possimus
+            consequuntur, adipisci architecto veniam dolorum esse autem. Natus sapiente officiis, quisquam temporibus
+            quod illum! Non atque autem molestiae necessitatibus omnis expedita enim itaque assumenda facilis iste minus
+            earum dolorum, quis dolore ab deleniti ut! Eos ut voluptatem nobis nesciunt est! Delectus optio in ea eius
+            eaque explicabo iure dolor minima ut nihil! Minus pariatur commodi facere sint laboriosam numquam quasi
+            aspernatur voluptate repudiandae placeat, nulla quae est. Sunt, fugit maiores qui corrupti magni soluta unde
+            doloremque eligendi, mollitia rem incidunt eveniet necessitatibus nostrum ipsa placeat voluptate enim non
+            dolores sit nihil consequatur consequuntur itaque quasi. Dolorum, accusamus, ipsum perferendis repudiandae
+            molestias ullam eaque fugit enim quae doloremque error, delectus soluta aliquam numquam veniam tempore. Qui
+            repudiandae dolores voluptatem molestiae cum earum consectetur ipsum voluptatibus laborum nesciunt maiores
+            reprehenderit iure tempore similique dolorum necessitatibus, officiis, explicabo doloribus quae. Molestiae
+            quibusdam eveniet aspernatur nobis corporis velit harum, odit laborum consectetur quod temporibus minima
+            sequi, rerum amet ducimus commodi dicta dolore culpa qui numquam vel. Labore voluptates est magni pariatur
+            impedit quidem ipsam suscipit iusto, recusandae deserunt. Quaerat ad sapiente et molestias optio
+            perspiciatis recusandae, quis minima consequatur? Delectus accusamus temporibus blanditiis obcaecati
+            praesentium laborum iure architecto consequatur unde optio autem nobis eaque culpa tempora in, adipisci eum
+            eligendi aperiam corporis sequi ipsa, ab rem quidem dolorem. Accusamus repellendus aperiam hic repellat
+            sequi illum libero debitis possimus veritatis, ex aspernatur iusto molestias quos aut? In nostrum explicabo
+            temporibus dolor aspernatur. Nam at quo vero quis fuga eligendi mollitia tenetur iusto, ad aspernatur
+            deserunt! Placeat ut officiis dignissimos eligendi odit, quasi totam assumenda est nemo accusamus laborum
+            expedita fugiat facere laboriosam ea distinctio qui, corrupti temporibus eius iure voluptas quam repellat?
+            Quia sint velit inventore sunt rem laborum atque a natus obcaecati consequuntur temporibus, saepe,
+            reiciendis tenetur cupiditate autem exercitationem. Est reprehenderit perspiciatis animi tempora perferendis
+            officiis, voluptas labore autem officia dolorem doloremque? Sit, temporibus unde, placeat incidunt, iure aut
+        </p>
+        <p class="anotherElement">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repellat, sit eaque quis a
+            totam quae earum amet
+            voluptate culpa ullam praesentium corporis sapiente recusandae animi. <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29kaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60"
+                alt="codingImg">
+            dolorum blanditiis. Sapiente rerum consectetur, autem sequi impedit sed repellat aliquam corporis itaque
+            iusto ad nisi voluptatem magnam adipisci magni nihil inventore molestias! Amet, itaque blanditiis. Impedit
+            explicabo eum, maiores quis voluptatibus optio nostrum possimus accusantium aliquam nesciunt, dolorem quod
+            quam non ipsa exercitationem laborum recusandae beatae rerum. Adipisci alias velit facilis. Cumque ducimus
+            distinctio harum, molestiae in commodi quas excepturi fugit itaque possimus facere vitae voluptate
+            architecto perferendis quo voluptatem neque porro aperiam ad velit quibusdam error ea suscipit. Corporis
+            aperiam sequi voluptas vel nulla ipsa, odio pariatur eum, tenetur, dolor eligendi provident fugit itaque nam
+            quae ipsum laborum alias deserunt cumque iusto sint! Minus, consequuntur accusantium assumenda nesciunt
+            inventore quam omnis odit neque nulla voluptate iste sunt earum similique delectus mollitia harum quidem
+            ipsa ipsum qui. Unde aliquam pariatur molestiae nobis ea assumenda perspiciatis maxime eius asperiores
+            ratione ut quasi, illum eligendi itaque optio iste, laboriosam mollitia, natus illo! Fuga esse vero placeat
+            sequi! Perferendis vitae perspiciatis suscipit corporis provident repudiandae enim fugit nulla praesentium
+            beatae neque sunt alias excepturi quisquam dolore assumenda, rem quas quibusdam reiciendis soluta
+            repellendus rerum officia repellat sapiente. Necessitatibus ex obcaecati veritatis. Optio nulla, iure
+            repellendus voluptate dolore cupiditate, aliquam pariatur nam magnam expedita maiores delectus error
+            impedit. Suscipit quaerat consectetur explicabo, facilis earum qui dolorem est itaque rem voluptate neque
+            odit ipsam natus tempora ratione maxime sit sint officia praesentium illum culpa ut tenetur quis? Tenetur
+            omnis obcaecati inventore quaerat ex officia eum distinctio laborum voluptate neque unde eligendi mollitia.
+        </p>
+        <p class="textSelection">
+        <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h1>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque omnis dolore adipisci facilis dolorum
+        eveniet consequuntur, id accusantium non harum. Sapiente commodi aliquam tempore modi accusamus temporibus nulla
+        optio dolorem eos officiis ullam tempora atque inventore, doloremque illo mollitia, consequuntur eaque possimus?
+        Voluptates, nesciunt voluptatibus? Doloribus qui exercitationem magni distinctio obcaecati voluptate
+        reprehenderit, voluptas veniam suscipit unde assumenda debitis pariatur, quae reiciendis eaque dolorem autem
+        sint iste, adipisci architecto. Optio deleniti officiis expedita culpa laboriosam libero omnis blanditiis, porro
+        fuga dolore perferendis, illo asperiores nesciunt voluptates cumque. Est inventore aspernatur, voluptates
+        eveniet tempora minima alias officia dicta ea atque eos? Vitae culpa delectus assumenda numquam ratione rerum
+        mollitia unde sequi, ab vel, id natus ducimus autem harum dolorum quo est enim! Excepturi corrupti aliquid quia
+        quam reiciendis, similique blanditiis quod corporis sequi laudantium maxime ipsum magnam incidunt ipsam aliquam
+        dolorem atque saepe iste cupiditate illum beatae quis perferendis unde? Laborum dolor veniam est, assumenda
+        nobis quos alias eum quibusdam perferendis iste! Odio numquam nulla nam facilis, aut ducimus, blanditiis
+        consequuntur iure rem debitis id, adipisci tempore. Labore consectetur nulla dolore, mollitia dolor eius animi
+        repellat commodi incidunt, unde accusamus quibusdam esse consequuntur cumque atque? Reiciendis aliquam incidunt
+        quidem culpa mollitia, quas perferendis, libero reprehenderit distinctio ducimus minima provident laborum illum
+        quos, eaque eveniet dolorum consectetur quod doloribus odit officia recusandae ab? Iusto maxime saepe quam
+        dolorum totam perferendis dignissimos nostrum dicta nisi obcaecati sit nulla enim vero tempore ex facere,
+        laboriosam excepturi magni velit est quibusdam illo earum soluta ut. Illo, voluptatibus perspiciatis commodi
+        perferendis vel sapiente, voluptates delectus pariatur sed quae eveniet aliquam sunt adipisci! Mollitia
+        dignissimos, explicabo quis distinctio illum deserunt eligendi adipisci quod dolor alias saepe dolore incidunt
+        molestiae quae sunt obcaecati provident, perferendis in eveniet repellendus nulla quia repellat. Odio sapiente
+        odit laudantium repudiandae nostrum animi.</p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .mainContain {
+            box-sizing: border-box;
+            padding: 2rem;
+        }
+
+        .rowTable {
+            background-color: black;
+            border: 0.25rem solid black;
+            box-sizing: border-box;
+        }
+
+        .boxColor {
+            background-color: #362828;
+            color: white;
+            border: 0.02rem solid white;
+            text-align: center;
+            margin: 1.75rem 0rem;
+        }
+
+        .box:hover {
+            background-color: white;
+            opacity: 0.89;
+            color: black;
+        }
+
+        .box:not(.SelectMeNot) {
+            background-color: white;
+            opacity: 0.89;
+            color: black;
+        }
+
+
+        div .active-box {
+            background-color: bisque;
+            color: black;
+        }
+
+        div .active-box a {
+            color: red;
+            text-decoration: none;
+        }
+
+        .box:nth-child(even) {
+            background-color: rgb(0, 122, 0);
+        }
+
+        div .active-box a {
+            color: rgb(20, 11, 4) !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="rowTable">
+            <div class="box boxColor box-1">
+                <h4>This is box 1</h4>
+            </div>
+            <div class="box boxColor box-2">
+                <h4>This is box 2</h4>
+            </div>
+            <div class="box boxColor box-3">
+                <h4>This is box 3</h4>
+            </div>
+            <div class="box boxColor box-4">
+                <h4>This is box 4</h4>
+            </div>
+            <div class="box boxColor box-5 SelectMeNot">
+                <h4>This is box 5 Select me not</h4>
+            </div>
+            <div class="box boxColor box-6">
+                <h4>This is box 6</h4>
+            </div>
+            <div class=" boxColor box-7 active-box">
+                <a href="javascript:void(0)">
+                    <h4>This is box 7</h4>
+                </a>
+            </div>
+            <div class="  boxColor box-8 active-box">
+                <a href="javascript:void(0)">
+                    <h4>This is box 8</h4>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

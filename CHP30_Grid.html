@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        body {
+            background-color: #fefefe;
+        }
+
+        .mainContain {
+            box-sizing: border-box;
+            padding: 1.6rem;
+            background-color: #007bff;
+        }
+
+        .container {
+            background-color: #dadada;
+            height: 50rem;
+            box-sizing: border-box;
+            display: grid;
+            /* grid-template-rows: 8rem 8rem 8rem ;
+            grid-template-columns: 8rem 8rem 8rem ; */
+            /* grid-template-rows: repeat(3, 1fr);
+            grid-template-columns: repeat(3, 1fr); */
+            grid-template-rows: 8rem 1fr 1fr;
+            grid-template-columns: 1fr 1fr 1fr;
+            row-gap: 1rem;
+            column-gap: 3rem;
+            /* Note: here we can apply justify-items on items; */
+            /* justify-items: center; */
+        }
+
+        .container:hover {
+            box-shadow: 0.50rem 0.50rem 1.5rem rgba(0, 0, 0, 0.86);
+        }
+
+        .item {
+            background-color: rgba(0, 0, 0, 1);
+            color: rgb(255, 255, 255);
+            height: 100%;
+            width: 100%;
+            border: 0.12rem solid rgba(0, 0, 0, 1);
+            box-sizing: border-box;
+            text-align: center;
+            font-size: 2.6rem;
+            /* margin: 1rem; */
+            padding: 1.5rem;
+        }
+
+        .item-1 {
+            /* grid-column-start: 1; */
+            /* grid-column-end: 4; */
+            /* Note: Here we can write this instead of start & end; */
+            grid-column: 1 / span 3;
+            width: 100%;
+        }
+
+        .item-2 {
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 2;
+            grid-row-end: 4;
+            /* justify-self: center; */
+            align-items: center;
+            place-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="container">
+            <div class="item item-1">1</div>
+            <div class="item item-2">2</div>
+            <div class="item item-3">3</div>
+            <div class="item item-4">4</div>
+            <div class="item item-5">5</div>
+            <div class="item item-6">6</div>
+            <!-- <div class="item item-7">7</div> -->
+            <!-- <div class="item item-8">8</div> -->
+            <!-- <div class="item item-9">9</div> -->
+        </div>
+    </div>
+</body>
+
+</html>

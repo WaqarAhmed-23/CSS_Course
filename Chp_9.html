@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types Of Font Sizes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: gray;
+            height: 1000px;
+        }
+
+        .container {
+            background-color: black;
+            height: 200px;
+            width: 200px;
+            margin: 6px;
+            display: inline-block;
+            color: white;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Changing Font Sizes */
+        .c1 p {
+            font-size: 5px;
+        }
+
+        .c2 p {
+            font-size: 5vh;
+
+        }
+
+        .c3 p {
+            font-size: 5rems;
+        }
+
+        .c4 p {
+            font-size: 5em;
+        }
+
+        .c5 p {
+            font-size: 60%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <div class="container c1">
+            <p>
+                Fonts in 5 pixels!
+            </p>
+        </div>
+        <div class="container c2">
+            <p>
+                Fonts in 5 vh!
+            </p>
+        </div>
+        <div class="container c3">
+            <p>
+                Fonts in 5 rems!
+            </p>
+        </div>
+        <div class="container c4">
+            <p>
+                Fonts in 5 em!
+            </p>
+        </div>
+        <div class="container c5">
+            <p>
+                Fonts in 60%!
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

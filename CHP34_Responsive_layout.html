@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        .layout {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav,
+        .sidebar,
+        .content {
+            background-color: seagreen;
+            color: white;
+        }
+
+        .nav {
+            width: 100%;
+            height: 4rem;
+            text-align: center;
+            padding: 0.50rem;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .sidebar {
+            width: 20%;
+            margin-right: 1rem;
+            height: 32rem;
+            border: 0.25rem solid seagreen;
+            box-shadow: 0.25rem 0.25rem 1rem rgba(0, 0, 0, 0.86);
+        }
+
+        .content {
+            width: 78%;
+            height: 32rem;
+            border: 2px solid seagreen;
+        }
+
+        @media (max-width: 800px) {
+            .sidebar {
+                width: 100%;
+                height: 300px;
+                margin-bottom: 1rem;
+                margin-right: 0;
+            }
+
+            .content {
+                width: 100%;
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <!-- <span>
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="icon icon-hamburger"
+                fill="none" viewBox="0 0 18 16">
+                <path
+                    d="M1 .5a.5.5 0 100 1h15.71a.5.5 0 000-1H1zM.5 8a.5.5 0 01.5-.5h15.71a.5.5 0 010 1H1A.5.5 0 01.5 8zm0 7a.5.5 0 01.5-.5h15.71a.5.5 0 010 1H1a.5.5 0 01-.5-.5z"
+                    fill="red">
+                </path>
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="icon icon-close"
+                fill="none" viewBox="0 0 18 17">
+                <path
+                    d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z"
+                    fill="blue">
+                </path>
+            </svg>
+        </span> 
+        <svg xmlns="http://www.w3.org/2000/svg" >
+            <symbol id="icon-search" viewBox="0 0 18 19" fill="none">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 112.85 3.5a5.784 5.784 0 018.18 8.18zm.26 1.12a6.78 6.78 0 11.72-.7l5.4 5.4a.5.5 0 11-.71.7l-5.41-5.4z" fill="currentColor"></path>
+            </symbol>
+          
+            <symbol id="icon-reset" class="icon icon-close" fill="none" viewBox="0 0 18 18" stroke="currentColor">
+              <circle r="8.5" cy="9" cx="9" stroke-opacity="0.2"></circle>
+              <path d="M6.82972 6.82915L1.17193 1.17097" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"></path>
+              <path d="M1.22896 6.88502L6.77288 1.11523" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"></path>
+            </symbol>
+          
+            <symbol id="icon-close" class="icon icon-close" fill="none" viewBox="0 0 18 17">
+              <path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor">
+            </path></symbol>
+          </svg> -->
+        <div class="layout">
+            <div class="nav">Navbar</div>
+            <div class="sidebar">Sidebar</div>
+            <div class="content">Content</div>
+        </div>
+    </div>
+</body>
+
+</html>

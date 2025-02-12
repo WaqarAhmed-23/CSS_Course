@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimum Width</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .mainContain {
+            padding: 30px;
+        }
+
+        .box-1 {
+            height: 31.25rem;
+            width: 31.25rem;
+            border: 2px solid black;
+            margin: 0 auto;
+            background-color: rgba(0, 0, 0, 1);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            display: block;
+            box-sizing: border-box;
+        }
+
+        .box-1 h3 {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .box-1 p {
+            background-color: #f5f5f5;
+            border: 2px solid #f5f5f5;
+            color: rgba(0, 0, 0, 1);
+            padding: 1.5rem;
+            margin: 1rem;
+            display: inline-block;
+            box-sizing: border-box;
+            /* Note: Content kitna bhi bada ho jaye uski max-width 26rem rahegi  */
+            max-width: 26rem;
+            /* Note Content Kitna bhi bada ho jaye uski min-width 5rem rahegi */
+            min-width: 5rem;
+        }
+
+        .box-1 p span {
+            font-weight: bold;
+            display: block;
+        }
+
+        .bld {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="box-1">
+            <h3> Max & Min width</h3>
+            <p><Span>This is for max width</Span>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam sapiente neque quia cumque perferendis
+                tempore ab ea rem quod nobis esse quae quam ipsa, nesciunt aperiam sunt ex eveniet iusto amet incidunt
+                recusandae. Similique ea nostrum consequuntur sint voluptatem nesciunt enim saepe eligendi laborum
+                tempore voluptate nobis perspiciatis at officiis obcaecati laboriosam magnam, dolore incidunt dolor
+                deserunt velit unde, possimus hic! Animi veritatis, eaque quod unde nulla nam iure?
+            </p>
+            <br>
+            <p class="bld">This content will fit in min-width</p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+        }
+
+        body {
+            background-color: seagreen;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            height: 100%;
+            border: 0.25rem solid rgba(0, 0, 0, 1);
+            background-color: rgba(0, 0, 0, 1);
+            /* Display flex with flex-wrap: */
+            display: flex;
+            flex-wrap: wrap;
+
+            /* That's how we can center a div in flexbox: */
+            /* justify-content: center; */
+            /* justify-content:space-between; */
+            /* justify-content:space-around; */
+            justify-content: space-evenly;
+            align-items: center;
+
+            /* Flex-direction: */
+            flex-direction: row;
+
+            /*  Note: This is short-hand of flex-direction & flex-wrap property:
+                Syntax--> flex-flow: column wrap;
+            */
+            /* flex-flow: row-reverse wrap; */
+        }
+
+        .item {
+            background-color: DodgerBlue;
+            text-align: center;
+            border: 0.16rem solid white;
+            margin: 0.80rem;
+            padding: 2rem;
+            width: 4rem;
+            height: 4rem;
+            font-size: 3.5rem;
+        }
+
+        /* Note: Here we an use these properties for controlling the flex items; */
+        .item-1 {
+            order: 2;
+            /* Note: flex-direction is column ? this will consider as a height : flex-direction is row ? this will consider as width;  */
+            flex-basis: 6rem;
+        }
+
+        .item-8 {
+            order: 3;
+            flex-grow: 3;
+            flex-shrink: 3;
+        }
+
+        .item-3 {
+            flex-shrink: 3;
+        }
+
+        /* ******** Flex-short hand ******** */
+        /*  Syntax--> flex: flex-grow flex-shrink flex-basis; */
+
+        /* One more property of flexbox:
+            align-self: center; 
+         */
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <h1>CSS Flexbox:</h1>
+        <div class="container">
+            <div class=" item item-1">1</div>
+            <div class=" item item-2">2</div>
+            <div class=" item item-3">3</div>
+            <div class=" item item-4">4</div>
+            <div class=" item item-5">5</div>
+            <div class=" item item-6">6</div>
+            <div class=" item item-7">7</div>
+            <div class=" item item-8">8</div>
+        </div>
+    </div>
+</body>
+
+</html>

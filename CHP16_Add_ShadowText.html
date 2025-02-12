@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Shadow</title>
+    <script>
+
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgba(0, 0, 0, 1);
+        }
+
+        .box-1 {
+            height: 500px;
+            width: 800px;
+            border: 5px solid black;
+            border-radius: 36px;
+            box-shadow: 0px 0px 20px inset red;
+            margin: 0rem auto;
+        }
+
+        .box-1 p {
+            /* Syntax for text shadow:
+            text-shadow: x y  color; */
+            text-shadow: 6px 0px 20px red;
+            font-size: 8rem;
+            margin: 50px;
+        }
+
+        .btn-1,
+        .btn-2,
+        .btn-3 {
+            display: inline-block;
+            margin: 0rem 5rem;
+        }
+
+        .btn-1 button,
+        .btn-2 button,
+        .btn-3 button {
+            height: 4rem;
+            width: 16rem;
+            border: 2px solid black;
+            border-radius: 6px;
+            font-size: large;
+        }
+
+        .btn-1 button {
+            background-color: rgba(0, 0, 0, 1);
+            color: black;
+            box-shadow: 0px 0px 8px inset red;
+            text-shadow: 3px 0px 6px red;
+        }
+
+        .btn-2 button {
+            background-color: rgba(0, 0, 0, 1);
+            color: black;
+            box-shadow: 0px 0px 8px inset green;
+            text-shadow: 3px 0px 6px green;
+        }
+
+        .btn-3 button {
+            background-color: rgba(0, 0, 0, 1);
+            color: black;
+            box-shadow: 0px 0px 8px inset blue;
+            text-shadow: 3px 0px 6px blue;
+        }
+    </style>
+</head>
+
+
+<body>
+    <div class="mainContain">
+        <div class="box-1" id="dynChange">
+            <p>Hey Look Here :) </p>
+        </div>
+        <div class="btn-1">
+            <button onclick="myFuncRed();">Red</button>
+        </div>
+
+        <div class="btn-2">
+            <button onclick="myFuncGreen();">Green</button>
+        </div>
+
+        <div class="btn-3">
+            <button onclick="myFuncBlue();">Blue</button>
+        </div>
+    </div>
+</body>
+
+</html>

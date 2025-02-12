@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controlling Overflow Text</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .mainContain {
+            background-color: #515152;
+            padding: 2rem;
+            box-sizing: border-box;
+            height: 36rem;
+        }
+
+        .box-1,
+        .box-2,
+        .box-3 {
+            height: 18.75rem;
+            width: 18.75rem;
+            border: 0.3rem solid black;
+            display: inline-block;
+            margin: 0rem 2.6rem;
+            text-align: center;
+        }
+
+        .box-1 {
+            overflow: hidden;
+            /* overflow:visible; */
+        }
+
+        .box-2 {
+            overflow: auto;
+        }
+
+        .box-3 {
+            overflow: scroll;
+
+        }
+
+        .box-1 h2,
+        .box-2 h2,
+        .box-3 h2 {
+            background-color: #353535;
+            color: white;
+            border-bottom: 2px solid #ccc;
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mainContain">
+        <div class="box-1">
+            <h2>Overflow Hidden & Visible</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur sunt, sint, temporibus fugiat suscipit
+                odio explicabo autem ipsa molestiae consequatur, quam natus ab aspernatur similique alias perspiciatis
+                corporis deleniti possimus illo laboriosam. Quia illum ducimus perspiciatis, officiis ipsum voluptates
+                aliquid eos quod rerum iure laboriosam impedit non repellat? Mollitia culpa perferendis maiores ratione,
+                tenetur consequuntur natus, maxime inventore vero magni, a voluptate cumque corporis soluta quidem
+                aspernatur laudantium porro sequi suscipit laborum voluptates dicta! Cupiditate eaque, nobis, maxime
+                numquam atque maiores aperiam itaque recusandae architecto ipsa totam soluta veritatis possimus
+                explicabo culpa doloribus quibusdam molestias sequi expedita distinctio? Ut rerum ratione dolore et
+                accusamus temporibus velit quas, earum quo dicta molestiae voluptatum dolorum libero? Dicta, error
+                reiciendis. Impedit facere qui exercitationem. Illum eveniet quis labore, aliquid ut nesciunt distinctio
+                cumque odit, voluptatem ratione, suscipit natus? Reiciendis, est quod libero explicabo officiis ipsam
+                ipsum veritatis, numquam enim iusto molestiae et nemo hic? Dolorem, quidem explicabo vitae beatae libero
+                eligendi eaque molestiae reprehenderit facere autem, modi asperiores. Ad aperiam amet cum ex nihil
+                nobis, ducimus esse velit aliquam quibusdam soluta odio facere a. Et delectus molestias quod, porro,
+                libero provident voluptates vero natus in ex corrupti amet sit distinctio repellat reiciendis autem?
+            </p>
+        </div>
+
+        <div class="box-2">
+            <h2>Overflow Auto</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur sunt, sint, temporibus fugiat suscipit
+                odio explicabo autem ipsa molestiae consequatur, quam natus ab aspernatur similique alias perspiciatis
+                corporis deleniti possimus illo laboriosam. Quia illum ducimus perspiciatis, officiis ipsum voluptates
+                aliquid eos quod rerum iure laboriosam impedit non repellat? Mollitia culpa perferendis maiores ratione,
+                tenetur consequuntur natus, maxime inventore vero magni, a voluptate cumque corporis soluta quidem
+                aspernatur laudantium porro sequi suscipit laborum voluptates dicta! Cupiditate eaque, nobis, maxime
+                numquam atque maiores aperiam itaque recusandae architecto ipsa totam soluta veritatis possimus
+                explicabo culpa doloribus quibusdam molestias sequi expedita distinctio? Ut rerum ratione dolore et
+                accusamus temporibus velit quas, earum quo dicta molestiae voluptatum dolorum libero? Dicta, error
+                reiciendis. Impedit facere qui exercitationem. Illum eveniet quis labore, aliquid ut nesciunt distinctio
+                cumque odit, voluptatem ratione, suscipit natus? Reiciendis, est quod libero explicabo officiis ipsam
+                ipsum veritatis, numquam enim iusto molestiae et nemo hic? Dolorem, quidem explicabo vitae beatae libero
+                eligendi eaque molestiae reprehenderit facere autem, modi asperiores. Ad aperiam amet cum ex nihil
+                nobis, ducimus esse velit aliquam quibusdam soluta odio facere a. Et delectus molestias quod, porro,
+                libero provident voluptates vero natus in ex corrupti amet sit distinctio repellat reiciendis autem?
+            </p>
+        </div>
+
+        <div class="box-3">
+            <h2>Overflow Scroll</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur sunt, sint, temporibus fugiat suscipit
+                odio explicabo autem ipsa molestiae consequatur, quam natus ab aspernatur similique alias perspiciatis
+                corporis deleniti possimus illo laboriosam. Quia illum ducimus perspiciatis, officiis ipsum voluptates
+                aliquid eos quod rerum iure laboriosam impedit non repellat? Mollitia culpa perferendis maiores ratione,
+                tenetur consequuntur natus, maxime inventore vero magni, a voluptate cumque corporis soluta quidem
+                aspernatur laudantium porro sequi suscipit laborum voluptates dicta! Cupiditate eaque, nobis, maxime
+                numquam atque maiores aperiam itaque recusandae architecto ipsa totam soluta veritatis possimus
+                explicabo culpa doloribus quibusdam molestias sequi expedita distinctio? Ut rerum ratione dolore et
+                accusamus temporibus velit quas, earum quo dicta molestiae voluptatum dolorum libero? Dicta, error
+                reiciendis. Impedit facere qui exercitationem. Illum eveniet quis labore, aliquid ut nesciunt distinctio
+                cumque odit, voluptatem ratione, suscipit natus? Reiciendis, est quod libero explicabo officiis ipsam
+                ipsum veritatis, numquam enim iusto molestiae et nemo hic? Dolorem, quidem explicabo vitae beatae libero
+                eligendi eaque molestiae reprehenderit facere autem, modi asperiores. Ad aperiam amet cum ex nihil
+                nobis, ducimus esse velit aliquam quibusdam soluta odio facere a. Et delectus molestias quod, porro,
+                libero provident voluptates vero natus in ex corrupti amet sit distinctio repellat reiciendis autem?
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

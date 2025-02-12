@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid practice</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tw-elements/dist/css/tw-elements.min.css" />
+    <script src="https://cdn.tailwindcss.com/3.3.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tw-elements/dist/js/tw-elements.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                fontFamily: {
+                    sans: ["Roboto", "sans-serif"],
+                    body: ["Roboto", "sans-serif"],
+                    mono: ["ui-monospace", "monospace"],
+                },
+            },
+            corePlugins: {
+                preflight: false,
+            },
+        };
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .mainContain {
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 1);
+            height: 100%;
+            display: grid;
+            grid-template-rows: 4rem 1fr;
+            grid-template-columns: repeat(3, 1fr);
+            row-gap: 2rem;
+        }
+
+        .item {
+            background-color: white;
+            height: 6rem;
+            width: 6rem;
+            box-sizing: border-box;
+            color: white;
+        }
+
+        .item-1 {
+            grid-column: 1 / span 3;
+            width: 100%;
+            border-bottom: 0.25rem solid white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .08), 0 4px 12px rgba(0, 0, 0, .08);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            position: fixed;
+            z-index: 1;
+        }
+
+        .item-2 {
+            grid-row: 2 / span 4;
+            grid-column: 1 / span 3;
+            width: 100%;
+            height: 100%;
+        }
+
+        .logo {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .logo-img {
+            background-color: #82bc2f;
+            height: 4rem;
+            width: 4rem;
+            border: 2px solid #82bc2f;
+            border-radius: 50%;
+        }
+
+        .logo-name {
+            color: rgba(0, 0, 0, 1);
+            margin: 0 0.25rem;
+            font-size: 2rem;
+            font-weight: bold;
+            font-family: sans-serif;
+            transition: 0.2s;
+        }
+
+        .navbar-ul {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .navbar-ul li {
+            margin: 2rem 3rem;
+        }
+
+        .navbar-ul li a {
+            color: #303538;
+            font-size: 1.2rem;
+            font-weight: bold;
+            font-family: sans-serif;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        .navbar-ul li a:hover {
+            color: #82bc2f;
+        }
+
+        .content p img {
+            float: right;
+            margin: 2rem;
+            height: 15rem;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="mainContain">
+        <div class="container">
+            <div class="item item-1">
+                <div class="logo">
+                    <div class="logo-img">
+                        <img src="https://www.svgrepo.com/show/455172/route.svg" />
+                    </div>
+                    <div class="logo-name">FuncTravels</div>
+                </div>
+                <nav class="navbar">
+                    <ul class="navbar-ul">
+                        <li><a href="javascript:void(0)">Home</a></li>
+                        <li><a href="javascript:void(0)">Services</a></li>
+                        <li><a href="javascript:void(0)">About Us</a></li>
+                        <li><a href="javascript:void(0)">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="item item-2">
+                <div id="carouselExampleIndicators" class="relative" data-te-carousel-init data-te-carousel-slide>
+                    <!--Carousel indicators-->
+                    <div class="absolute bottom-0 left-0 right-0 z-[2] mx-[15%] mb-4 flex list-none justify-center p-0"
+                        data-te-carousel-indicators>
+                        <button type="button" data-te-target="#carouselExampleIndicators" data-te-slide-to="0"
+                            data-te-carousel-active
+                            class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-white bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-te-target="#carouselExampleIndicators" data-te-slide-to="1"
+                            class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-white bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-te-target="#carouselExampleIndicators" data-te-slide-to="2"
+                            class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-white bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
+                            aria-label="Slide 3"></button>
+                    </div>
+
+                    <!--Carousel items-->
+                    <div class="relative w-full overflow-hidden after:clear-both after:block after:content-['']">
+                        <!--First item-->
+                        <div class="relative float-left -mr-[100%] w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                            data-te-carousel-fade data-te-carousel-active>
+                            <img src="https://mdbcdn.b-cdn.net/img/new/slides/041.webp" class="block w-full"
+                                alt="Wild Landscape" />
+                        </div>
+                        <!--Second item-->
+                        <div class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                            data-te-carousel-fade>
+                            <img src="https://mdbcdn.b-cdn.net/img/new/slides/042.webp" class="block w-full"
+                                alt="Camera" />
+                        </div>
+                        <!--Third item-->
+                        <div class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                            data-te-carousel-fade>
+                            <img src="https://mdbcdn.b-cdn.net/img/new/slides/043.webp" class="block w-full"
+                                alt="Exotic Fruits" />
+                        </div>
+                    </div>
+
+                    <!--Carousel controls - prev item-->
+                    <button
+                        class="absolute bottom-0 left-0 top-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center text-white opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:text-white hover:no-underline hover:opacity-90 hover:outline-none focus:text-white focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
+                        type="button" data-te-target="#carouselExampleIndicators" data-te-slide="prev">
+                        <span class="inline-block h-8 w-8">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="h-6 w-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                            </svg>
+                        </span>
+                        <span
+                            class="!absolute !-m-px !h-px !w-px !overflow-hidden !whitespace-nowrap !border-0 !p-0 ![clip:rect(0,0,0,0)]">Previous</span>
+                    </button>
+                    <!--Carousel controls - next item-->
+                    <button
+                        class="absolute bottom-0 right-0 top-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center text-white opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:text-white hover:no-underline hover:opacity-90 hover:outline-none focus:text-white focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
+                        type="button" data-te-target="#carouselExampleIndicators" data-te-slide="next">
+                        <span class="inline-block h-8 w-8">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="h-6 w-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                            </svg>
+                        </span>
+                        <span
+                            class="!absolute !-m-px !h-px !w-px !overflow-hidden !whitespace-nowrap !border-0 !p-0 ![clip:rect(0,0,0,0)]">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum explicabo vero libero in vitae quod voluptas
+            dolorem repellendus corporis ab, ipsa error dicta molestiae aut autem quas obcaecati est omnis aliquid
+            cumque nulla quis. Odio nihil suscipit cumque neque assumenda in aut. Ea fugit quasi fugiat et aut enim ex
+            modi eum alias eos quidem, inventore quae minima autem libero perferendis ipsum laboriosam nobis pariatur
+            accusantium cum mollitia distinctio! Ipsa dignissimos quas sequi saepe dolores consequuntur dolorum
+            exercitationem cumque illum tempora, harum ut fuga aperiam magni similique, a aliquid obcaecati, eaque et!
+            Minus officia sint error debitis blanditiis inventore nihil ipsam quas consequatur nemo, reiciendis
+            laboriosam possimus ducimus voluptate. Adipisci voluptate suscipit assumenda quibusdam magnam rerum dolorum
+            corrupti. Beatae velit dicta, natus porro eum consequatur! Consequuntur possimus architecto eos adipisci
+            voluptatem similique, eaque maiores ut alias iste reiciendis quam pariatur consequatur modi eius quae quo!
+            Quaerat, mollitia nobis recusandae adipisci rem totam voluptate rerum ipsam unde illo reprehenderit magni
+            laborum molestiae reiciendis error odio fugiat libero incidunt deserunt quasi debitis aut! Libero
+            reprehenderit, accusamus incidunt ratione quae mollitia minima, ipsa, dolorem eveniet exercitationem
+            voluptates amet officia quibusdam explicabo fugit rerum hic iste cum fugiat? Fuga et at culpa inventore
+            quibusdam autem voluptatem ex dicta non officia, exercitationem vel beatae eos dolor nam nulla consequuntur
+            animi placeat fugiat expedita recusandae? Maxime distinctio, necessitatibus quia itaque iusto quam animi ex
+            consequatur aut porro, laborum fugiat nulla fugit, minus vel saepe omnis? Reiciendis incidunt porro est. Et
+            non fugit obcaecati hic officiis dolor libero ratione itaque similique facilis, odio ducimus sapiente
+            accusamus vero ut ad nemo molestias quidem inventore labore quasi laboriosam praesentium. Odio eligendi odit
+            at. Suscipit alias ab repellat exercitationem animi excepturi temporibus quis omnis earum sed doloremque
+            dolorem fugiat, esse eveniet libero eligendi nemo dicta culpa. Tenetur nobis molestias reiciendis temporibus
+            incidunt porro id aperiam suscipit, at, expedita omnis provident fugit ex quisquam sint quos corporis iste
+            excepturi facilis quia odio est vitae earum laboriosam. Consequatur eveniet labore nobis? Aliquam,
+            exercitationem? Tempore recusandae laboriosam odit itaque debitis incidunt eaque veniam repellendus cum,
+            commodi accusamus nobis alias natus velit consequatur ducimus ipsa nemo maxime doloribus aspernatur illum
+            maiores eius? Odit voluptate labore rem repellendus adipisci odio quam veritatis, eligendi magnam nesciunt
+            praesentium corporis necessitatibus architecto quae sed veniam dolorum minus. Error asperiores, sunt vero
+            aperiam quidem accusamus cupiditate aliquam sit excepturi nihil recusandae dolorem eligendi quae eius
+            facilis alias placeat sequi tempora sed optio maiores reiciendis quasi quo. Veniam culpa quasi quod minima,
+            asperiores repellendus facere obcaecati quo dolorum? In magni sequi corrupti sit modi voluptates sapiente ad
+            dolores beatae explicabo dicta a minima, nostrum aut recusandae accusantium doloremque commodi consequuntur
+            repellendus vitae amet. Ab accusamus sed distinctio fugiat tempora dolorem saepe quas, deleniti autem, nulla
+            vel quasi porro possimus officiis perferendis libero magni corporis corrupti quam dolores placeat! Aliquid
+            quod id nesciunt, laboriosam ipsa, odit reiciendis molestias repellendus rem nulla excepturi voluptate
+            consequatur sapiente illo debitis aliquam voluptatum consectetur fugiat, ex accusamus laborum? Dolores
+            distinctio porro odit illum nulla itaque, quos aliquid! Doloribus excepturi, itaque voluptates suscipit,
+            maxime, quis facere vero nobis delectus quisquam exercitationem nam porro repellendus aspernatur nisi?
+            Dolores eligendi harum illum? Blanditiis inventore, adipisci unde dolorem officia, dolores exercitationem,
+            est sit asperiores earum qui mollitia natus nostrum. Cum incidunt, explicabo impedit excepturi totam quaerat
+            praesentium non voluptatibus est, aperiam quidem minima nemo sint error aut iste ex magni omnis voluptate.
+            Nesciunt est quae atque doloribus, numquam fugit sunt. Perferendis, ducimus! Dolorum enim aperiam numquam
+            ullam eligendi, asperiores qui aut ipsum molestias magnam recusandae incidunt. Unde accusamus laudantium
+            molestiae natus, ex molestias, pariatur velit alias, rem qui earum? Accusamus sit ad quaerat, illo cumque
+            mollitia dolores atque eaque vero qui magnam, non iste quas. Eius rem qui et sit natus in possimus,
+            temporibus ex perferendis quae sed, iste magnam magni adipisci culpa atque maxime quam beatae earum
+            architecto totam eligendi sunt repellendus enim. Expedita modi quia rem quidem aspernatur. Dolores ratione,
+            ipsam ipsa laboriosam nihil maiores dolorum aliquam odio doloremque. Ad expedita in, reprehenderit sint
+            distinctio perspiciatis, sequi voluptatem corporis facere esse consectetur. Eveniet voluptates autem,
+            voluptatibus excepturi deserunt sed dicta animi ad quibusdam aliquid ut officia reprehenderit nobis, est nam
+            dignissimos hic repellendus. Doloribus error voluptatibus inventore alias consequatur laudantium qui,
+            consequuntur dolore harum ipsam autem obcaecati ullam impedit? Accusantium, quia eos distinctio rem quasi
+            laboriosam quibusdam optio laudantium, eaque accusamus omnis odio ut debitis neque similique beatae dolorem
+            quas iusto magnam quae possimus veritatis provident! Dolor debitis nobis quo possimus mollitia quod libero,
+            labore voluptatem voluptates magni. Soluta totam aliquam impedit unde dolorum reiciendis placeat? Labore
+            veniam velit dolor a soluta pariatur ad quisquam nostrum officiis aspernatur voluptate laboriosam expedita
+            eum, aperiam cupiditate laborum perferendis, nisi tenetur. Exercitationem minus unde pariatur et doloribus
+            eius laborum, excepturi rem delectus quam fugit blanditiis velit nisi consequuntur, error impedit facilis
+            dolorem praesentium adipisci! Quia facilis nobis maxime itaque omnis voluptatum dolorem laborum ipsa est?
+            Quia quod doloribus distinctio, explicabo nihil consectetur corrupti aut! Sit ad temporibus velit reiciendis
+            non tempora repellat! Saepe aut expedita delectus iusto aliquam doloribus similique necessitatibus odit
+            assumenda sed? Perspiciatis ex tenetur quos commodi ut vitae temporibus ratione sit eveniet doloribus
+            cupiditate, voluptatem accusamus.
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3NiYovp4pj2yk-e5UKKTYuHjTu3tnM8HjBA&usqp=CAU"
+                alt="trl-img">
+
+
+            Quisquam nobis pariatur provident hic illum, quod fugit doloremque repudiandae, inventore ipsum unde
+            corporis minus, nihil nulla autem earum assumenda aut delectus? Modi, sint doloribus dignissimos officiis
+            temporibus quaerat quia unde. Eligendi repellendus voluptates delectus vitae enim autem minus quas
+            consequuntur voluptatibus, vel tenetur adipisci voluptatem, nostrum, iusto molestias corporis fuga nobis
+            mollitia at ab odit. Modi, odit, molestiae at, eligendi corporis ipsum quod quaerat quis repellendus
+            perspiciatis neque! Mollitia sit magni laudantium esse accusantium nobis ab consequuntur qui libero porro
+            numquam officiis, deleniti odio impedit. Voluptatem itaque suscipit fugiat sunt deleniti nesciunt magni fuga
+            reprehenderit voluptatum quidem quas architecto, ullam obcaecati perferendis dignissimos quos. Ab possimus
+            eveniet, illum, quasi magnam optio accusantium asperiores odit dolorem hic obcaecati sunt cupiditate,
+            nostrum pariatur! Blanditiis accusamus tempora amet qui. Saepe earum quasi sunt quas necessitatibus quo
+            ullam, officiis vero molestias aut facere pariatur odit sapiente eos ex illo placeat molestiae nihil quae
+            ipsum cumque, sit possimus iste. Harum neque repellat perspiciatis vel sit. Voluptatem voluptas doloribus
+            distinctio, numquam, enim nostrum vitae sapiente rem autem aliquid deleniti fuga excepturi. Facere, rerum
+            quam nesciunt, eveniet nihil sint temporibus harum accusamus delectus fuga vel sapiente nemo? Impedit
+            doloremque accusantium beatae doloribus. Enim ex quibusdam omnis, quas veniam fugiat inventore obcaecati?
+            Eveniet deleniti tempore, eius aliquid quos alias facere voluptates aut error debitis nemo saepe omnis
+            libero animi neque fugit quae, voluptate repellendus id tenetur quas ratione excepturi? Quidem voluptatem
+            aut consequatur nisi voluptate saepe quos exercitationem voluptates quasi laudantium ipsam, hic fugit
+            reprehenderit sunt est dolores inventore? Nulla odio, sit natus laborum libero nemo perferendis eligendi
+            modi, explicabo illum, asperiores deserunt. Consequatur ipsam ullam laboriosam saepe asperiores, similique
+            libero dolorem autem tenetur nostrum. Iste aliquam incidunt vero blanditiis, ut ipsam quibusdam nam illum
+            voluptatem sapiente quis rem debitis, facere illo assumenda consequuntur quas odit! Fugit eum perferendis
+            similique consectetur tempora iste. Iure nisi dolores voluptate nam cupiditate facilis cumque atque
+            laboriosam fugiat provident? Praesentium ipsam similique ipsum et amet eligendi nihil velit ducimus fugit
+            numquam accusantium mollitia quibusdam nam, exercitationem dignissimos voluptatibus quas. Voluptatem,
+            corporis earum.
+        </p>
+    </div>
+    <!--Footer container-->
+    <footer class="bg-neutral-900 text-center text-white">
+        <div class="container px-6 pt-6">
+            <div class="mb-6 flex justify-center">
+                <a href="javascript:(0)" type="button"
+                    class="m-1 h-9 w-9 rounded-full border-2 border-white uppercase leading-normal text-white transition duration-150 ease-in-out hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0"
+                    data-te-ripple-init data-te-ripple-color="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-full w-4" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                    </svg>
+                </a>
+
+                <a href="javascript:(0)" type="button"
+                    class="m-1 h-9 w-9 rounded-full border-2 border-white uppercase leading-normal text-white transition duration-150 ease-in-out hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0"
+                    data-te-ripple-init data-te-ripple-color="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-full w-4" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                    </svg>
+                </a>
+
+                <a href="javascript:(0)" type="button"
+                    class="m-1 h-9 w-9 rounded-full border-2 border-white uppercase leading-normal text-white transition duration-150 ease-in-out hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0"
+                    data-te-ripple-init data-te-ripple-color="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-full w-4" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M7 11v2.4h3.97c-.16 1.029-1.2 3.02-3.97 3.02-2.39 0-4.34-1.979-4.34-4.42 0-2.44 1.95-4.42 4.34-4.42 1.36 0 2.27.58 2.79 1.08l1.9-1.83c-1.22-1.14-2.8-1.83-4.69-1.83-3.87 0-7 3.13-7 7s3.13 7 7 7c4.04 0 6.721-2.84 6.721-6.84 0-.46-.051-.81-.111-1.16h-6.61zm0 0 17 2h-3v3h-2v-3h-3v-2h3v-3h2v3h3v2z"
+                            fill-rule="evenodd" clip-rule="evenodd" />
+                    </svg>
+                </a>
+
+                <a href="javascript:(0)" type="button"
+                    class="m-1 h-9 w-9 rounded-full border-2 border-white uppercase leading-normal text-white transition duration-150 ease-in-out hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0"
+                    data-te-ripple-init data-te-ripple-color="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-full w-4" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                </a>
+
+                <a href="javascript:(0)" type="button"
+                    class="m-1 h-9 w-9 rounded-full border-2 border-white uppercase leading-normal text-white transition duration-150 ease-in-out hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0"
+                    data-te-ripple-init data-te-ripple-color="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-full w-4" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z" />
+                    </svg>
+                </a>
+
+                <a href="javascript:(0)" type="button"
+                    class="m-1 h-9 w-9 rounded-full border-2 border-white uppercase leading-normal text-white transition duration-150 ease-in-out hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0"
+                    data-te-ripple-init data-te-ripple-color="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-full w-4" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+
+            </div>
+            <div class="footer-info">
+                Copyright ©2023
+                <a class="text-center" href="javascript:void(0)"> www.FuncTravels.com</a>
+                <p>All rights reserved!</p>
+                <div>Design by Waqar Ahmed</d>
+                </div>
+            </div>
+    </footer>
+    <script>
+        // Initialization for ES Users
+        // Initialization for ES Users
+        import {
+            Carousel,
+            initTE,
+        } from "tw-elements";
+
+        initTE({ Carousel });
+    </script>
+</body>
+
+</html>
